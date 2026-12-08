@@ -2,16 +2,14 @@
 
 Программа для радио. В известной песне одно слово закрывается звуком «пи». Слушатель угадывает, какое слово спрятано. На выходе два куска: задание и правильный ответ.
 
-Windows 10/11, x64. Шрифты внутри программы. Запускается с любого диска.
+Windows 10/11, x64. Язык по умолчанию — русский. Запускается с любого диска.
 
-## Скачать v3.0.2
+## Скачать v3.0.3
 
-- [Установщик](https://github.com/kabalvitalik/iz-pesni/releases/download/v3.0.2/Iz-pesni-v3-setup-x64.exe)
-- [Портативная версия](https://github.com/kabalvitalik/iz-pesni/releases/download/v3.0.2/Iz-pesni-v3.exe)
+- [Установщик](https://github.com/kabalvitalik/iz-pesni/releases/download/v3.0.3/Iz-pesni-v3-setup-x64.exe)
+- [Портативная версия](https://github.com/kabalvitalik/iz-pesni/releases/download/v3.0.3/Iz-pesni-v3.exe)
 
-В 3.0.2 убран запрет запуска только с диска E:.
-
-В установщике на втором шаге два варианта: полная установка в `C:\Programs\IzPesni` или портативный запуск без установки.
+Установщик тоже по-русски. На втором шаге: полная установка в `C:\Programs\IzPesni` или портативный запуск без установки.
 
 Тихая полная установка:
 
